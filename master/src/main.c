@@ -1,6 +1,6 @@
-#include <utils/hello.h>
+#include <headers/main.h>
 
 int main(int argc, char* argv[]) {
-    saludar("master");
+    inicializar_master(argc, argv);
     return 0;
 }

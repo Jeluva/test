@@ -1,6 +1,6 @@
-#include <utils/hello.h>
+#include <headers/main.h>
 
 int main(int argc, char* argv[]) {
-    saludar("query_control");
+    inicializar_query_control(argc, argv);
     return 0;
 }
