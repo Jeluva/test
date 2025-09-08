@@ -1,6 +1,7 @@
 #include <headers/inicializacion.h>
 
-t_log* logger = NULL;
+t_log* logger;
+int socket_servidor_query_control;
 
 void validar_argumentos(int argc, char* argv[]){
     if(argc != 2){

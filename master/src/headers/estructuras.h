@@ -30,6 +30,8 @@ typedef struct CONFIGURACION{
 extern t_log* logger; // Logger del proceso master.
 extern t_configuracion* configuracion; // Configuracion del proceso master.
 
+extern int socket_servidor_query_control;
+
 
 
 
