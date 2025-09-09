@@ -2,6 +2,8 @@
 
 t_log* logger;
 int socket_servidor_query_control;
+pthread_t hilo_conexiones_queryControl;
+int socket_servidor_worker;
 
 void validar_argumentos(int argc, char* argv[]){
     if(argc != 2){

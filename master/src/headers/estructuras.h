@@ -31,7 +31,10 @@ extern t_log* logger; // Logger del proceso master.
 extern t_configuracion* configuracion; // Configuracion del proceso master.
 
 extern int socket_servidor_query_control;
+extern int socket_servidor_worker;
 
+extern pthread_t hilo_conexiones_queryControl;
+extern pthread_t hilo_conexiones_worker;
 
 
 

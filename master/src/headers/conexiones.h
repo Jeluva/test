@@ -42,4 +42,14 @@ t_log* crear_logger_debug();
 
 void crear_servidor_para_queryControl();
 
+void crear_servidor_para_worker();
+
+void funcion_hilo_conexiones_queryControl(void *arg);
+
+
+void armar_estructura_queryControl(Paquete* paquete_queryControl, int socket_queryControl);
+
+int obtener_id_qc_unico();
+
+
 #endif /* HEADERS_CONFIGURACION_H_ */
